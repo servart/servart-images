@@ -25,7 +25,19 @@
  },
  "story": {
   "id": "18116542673143589",
-  "le": "2026-11-28T17:04+00:00"
+  "le": "2026-11-28T17:04+00:00",
+  "chiffres": {
+   "mi": {
+    "reach": 0,
+    "views": 4,
+    "replies": 0,
+    "shares": 0,
+    "navigation": 0,
+    "follows": 0,
+    "profile_visits": 0,
+    "total_interactions": 0
+   }
+  }
  },
  "fb_story": {
   "id": "2602846070142649",
