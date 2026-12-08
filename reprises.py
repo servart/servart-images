@@ -138,6 +138,15 @@ def threads_publier(rep):
         lien = appel(THREADS, pub, jeton, {"fields": "permalink"}).get("permalink", "")
     except Exception:
         lien = ""
+    if rep.get("threads_reponse"):
+        # Première réponse du compte sous sa propre publication, avec un lien marqué ?via= (porteur, 08/12/2026).
+        # API officielle (reply_to_id) ; jamais bloquant, une seule fois (seulement quand la publication est neuve).
+        try:
+            r = creer(media_type="TEXT", text=rep["threads_reponse"][:LIMITE_THREADS], reply_to_id=pub)
+            threads_attendre(r, jeton)
+            appel(THREADS, user + "/threads_publish", jeton, {"creation_id": r}, post=True)
+        except Exception as x:
+            print("Réponse Threads non publiée :", x)
     return pub, lien
 
 

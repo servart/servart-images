@@ -181,7 +181,8 @@ def passage():
                                "publiee_le": maintenant.isoformat(timespec="minutes"),
                                "media_id": media, "lien": lien,
                                "reprise": {"legende": p["legende"], "images": p.get("images"),
-                                           "video": p.get("video"), "story": p.get("story")}}, f)
+                                           "video": p.get("video"), "story": p.get("story"),
+                                           "threads_reponse": p.get("threads_reponse")}}, f)
         enregistrer(f"Publié : {titre}")
         notifier("Publié sur Instagram", f"« {titre} » est en ligne. {lien}")
     rattraper()
