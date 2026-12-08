@@ -29,5 +29,11 @@
   "id": "1346439811883743_122137513479481486",
   "lien": "https://www.facebook.com/122119690455481486/posts/122137513479481486",
   "le": "2026-12-08T22:31+00:00"
+ },
+ "story_essais": 1,
+ "story_erreur": "{\"error\":{\"message\":\"Media ID is not available\",\"type\":\"OAuthException\",\"code\":9007,\"error_subcode\":2207027,\"is_transient\":false,\"error_user_title\":\"Cannot Publish\",\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"fbtrace_id\":\"ABrgubuh8ufP0HRmuJfpTSa\"}}",
+ "fb_story": {
+  "id": "1635850401073434",
+  "le": "2026-12-08T22:32+00:00"
  }
 }
