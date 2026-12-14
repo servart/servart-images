@@ -22,5 +22,6 @@
   "Fin : envoyer à un ami DJ."
  ],
  "story": "https://raw.githubusercontent.com/servart/servart-images/main/2026-S50-fetes-dj-31-vide/story.jpg",
- "threads_reponse": "Extraits, offre du 31 et contact au même endroit, en un seul lien : ton profil de DJ sur Servart, gratuit. servart.fr/artistes?via=threads-dj-31"
+ "threads_reponse": "Extraits, offre du 31 et contact au même endroit, en un seul lien : ton profil de DJ sur Servart, gratuit. servart.fr/artistes?via=threads-dj-31",
+ "erreur": "Pas publiée : plus de 12 h de retard (prévue le 2026-12-13T18:00+01:00)."
 }
