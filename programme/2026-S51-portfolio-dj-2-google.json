@@ -1,0 +1,28 @@
+{
+ "nom": "2026-S51-portfolio-dj-2-google",
+ "titre": "DJ à Toulouse",
+ "publier_le": "2027-01-07T18:00+01:00",
+ "legende": "Quand un client cherche un DJ, il tape un métier et une ville : « DJ à Toulouse », « DJ mariage Lyon ». Pour apparaître, il faut une page qui répond exactement à ça. Un compte Instagram n'est pas fait pour.\n\nCe qu'on a construit sur Servart : une page par métier et par ville (servart.fr/dj/toulouse, servart.fr/photographe/lyon…), dont le titre dit ce que le client tape. Elle n'est proposée à Google que si un artiste y est inscrit : ton inscription fait exister celle de ta ville.\n\nTon profil a aussi son titre pour Google (ton nom, ton métier, ta ville), et chaque profil qui propose ses services est dans le plan du site que lit Google.\n\nDe ton côté :\n1. Remplis ta ville et tes métiers, sinon tu n'es sur aucune page.\n2. Active « Je propose mes services », sinon ton profil reste caché à Google.\n3. Mets ton lien partout : réseaux, bio, signature de mail.\n\nPersonne ne peut te promettre la première place sur Google, ni nous ni ceux qui la vendent. Mais une page claire, au bon nom, dans ta ville, c'est la base. Et c'est gratuit.\n\nCrée ton profil de DJ et choisis ta ville, lien en bio.\n\n#ArtistesLibres #dj #referencement #artisteindependant #djmariage",
+ "images": [
+  "https://raw.githubusercontent.com/servart/servart-images/main/2026-S51-portfolio-dj-2-google/01.jpg",
+  "https://raw.githubusercontent.com/servart/servart-images/main/2026-S51-portfolio-dj-2-google/02.jpg",
+  "https://raw.githubusercontent.com/servart/servart-images/main/2026-S51-portfolio-dj-2-google/03.jpg",
+  "https://raw.githubusercontent.com/servart/servart-images/main/2026-S51-portfolio-dj-2-google/04.jpg",
+  "https://raw.githubusercontent.com/servart/servart-images/main/2026-S51-portfolio-dj-2-google/05.jpg",
+  "https://raw.githubusercontent.com/servart/servart-images/main/2026-S51-portfolio-dj-2-google/06.jpg",
+  "https://raw.githubusercontent.com/servart/servart-images/main/2026-S51-portfolio-dj-2-google/07.jpg",
+  "https://raw.githubusercontent.com/servart/servart-images/main/2026-S51-portfolio-dj-2-google/08.jpg"
+ ],
+ "textes_alternatifs": [
+  "Titre « Quand un client tape DJ à Toulouse ».",
+  "Le client tape un métier et une ville ; il faut une page qui y répond.",
+  "Servart a une page par métier et par ville, par exemple servart.fr/dj/toulouse.",
+  "La page d'une ville n'est proposée à Google que si un artiste y est inscrit.",
+  "Le profil a un titre avec nom, métier et ville, et figure dans le plan du site.",
+  "À faire : ville et métiers, « Je propose mes services », partager son lien.",
+  "Personne ne peut promettre la première place.",
+  "Fin : créer son profil de DJ, lien en bio."
+ ],
+ "story": "https://raw.githubusercontent.com/servart/servart-images/main/2026-S51-portfolio-dj-2-google/story.jpg",
+ "threads_reponse": "Ta page « DJ dans ta ville » existe dès qu'un DJ de ta ville s'inscrit. Profil gratuit : servart.fr/artistes?via=threads-portfolio-google"
+}
